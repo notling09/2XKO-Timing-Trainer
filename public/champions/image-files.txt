@@ -1,0 +1,19 @@
+Champion images for the landing page belong in this folder.
+
+Required file names:
+
+- ahri.png
+- akali.png
+- blitzcrank.png
+- braum.png
+- caitlyn.png
+- darius.png
+- ekko.png
+- illaoi.png
+- jinx.png
+- teemo.png
+- vi.png
+- warwick.png
+- yasuo.png
+
+If a file is missing, the application will show a fallback card layout.

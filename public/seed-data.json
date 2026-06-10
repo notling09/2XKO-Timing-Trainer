@@ -1,0 +1,2873 @@
+{
+  "champions": [
+    {
+      "id": 1,
+      "name": "Ahri",
+      "color": "#E85D95"
+    },
+    {
+      "id": 2,
+      "name": "Akali",
+      "color": "#3EDAD4"
+    },
+    {
+      "id": 3,
+      "name": "Blitzcrank",
+      "color": "#F5A623"
+    },
+    {
+      "id": 4,
+      "name": "Braum",
+      "color": "#5B9BD5"
+    },
+    {
+      "id": 5,
+      "name": "Caitlyn",
+      "color": "#A8D8EA"
+    },
+    {
+      "id": 6,
+      "name": "Darius",
+      "color": "#C41E3A"
+    },
+    {
+      "id": 7,
+      "name": "Ekko",
+      "color": "#00D4AA"
+    },
+    {
+      "id": 8,
+      "name": "Illaoi",
+      "color": "#E07B39"
+    },
+    {
+      "id": 9,
+      "name": "Jinx",
+      "color": "#EE4C7C"
+    },
+    {
+      "id": 10,
+      "name": "Teemo",
+      "color": "#8BC34A"
+    },
+    {
+      "id": 11,
+      "name": "Vi",
+      "color": "#F06292"
+    },
+    {
+      "id": 12,
+      "name": "Warwick",
+      "color": "#9C27B0"
+    },
+    {
+      "id": 13,
+      "name": "Yasuo",
+      "color": "#5E8CC6"
+    }
+  ],
+  "combos": [
+    {
+      "id": 1,
+      "champion": "Ahri",
+      "category": "Easy",
+      "name": "Orb Confirm",
+      "inputs": [
+        "5L",
+        "5M",
+        "5H",
+        "S1"
+      ],
+      "description": "Ground chain into Orb of Deception for knockdown.",
+      "steps": [
+        "Open with 5L to check the range.",
+        "Chain 5M then 5H smoothly.",
+        "Cancel 5H into S1 for the safe knockdown."
+      ],
+      "notes": "S1 (Orb of Deception) travels forward and back – time the cancel just as 5H connects."
+    },
+    {
+      "id": 2,
+      "champion": "Ahri",
+      "category": "Easy",
+      "name": "Low Starter",
+      "inputs": [
+        "2L",
+        "2M",
+        "5H",
+        "S1"
+      ],
+      "description": "Low-hitting confirm that catches crouching opponents.",
+      "steps": [
+        "Start with 2L to hit low.",
+        "Link 2M quickly.",
+        "Stand up into 5H then cancel to S1."
+      ],
+      "notes": "The 2L must be confirmed before committing to the full chain."
+    },
+    {
+      "id": 3,
+      "champion": "Ahri",
+      "category": "Easy",
+      "name": "Air Chase",
+      "inputs": [
+        "5H",
+        "jM",
+        "jH",
+        "S1"
+      ],
+      "description": "Launcher into aerial follow-up.",
+      "steps": [
+        "Use 5H as a launcher to send opponent airborne.",
+        "Jump and hit jM then jH.",
+        "End with S1 for the aerial orb hit."
+      ],
+      "notes": "Move quickly after the launcher – the air window closes fast."
+    },
+    {
+      "id": 4,
+      "champion": "Ahri",
+      "category": "Easy",
+      "name": "Spirit Rush Cancel",
+      "inputs": [
+        "5M",
+        "5H",
+        "S2",
+        "Dash"
+      ],
+      "description": "Mid-screen pressure using Ahri's air dash.",
+      "steps": [
+        "Chain 5M into 5H.",
+        "Cancel into S2 to activate Spirit Rush.",
+        "Dash forward to continue pressure."
+      ],
+      "notes": "Spirit Rush lets Ahri move freely in the air – use it to confuse opponents."
+    },
+    {
+      "id": 5,
+      "champion": "Ahri",
+      "category": "Easy",
+      "name": "Quick Charm",
+      "inputs": [
+        "5L",
+        "5M",
+        "S1",
+        "5H",
+        "S2"
+      ],
+      "description": "Use Orb to set up Spirit Rush movement.",
+      "steps": [
+        "5L > 5M to confirm.",
+        "S1 orb for the forward hit.",
+        "5H then S2 Spirit Rush to reposition."
+      ],
+      "notes": "The orb going forward and returning creates two windows. Attack during both."
+    },
+    {
+      "id": 6,
+      "champion": "Ahri",
+      "category": "Advanced",
+      "name": "Charm Loop",
+      "inputs": [
+        "2L",
+        "5M",
+        "5H",
+        "S2",
+        "jM",
+        "jH",
+        "S1"
+      ],
+      "description": "Full combo route extending through Ahri's aerial movement.",
+      "steps": [
+        "Confirm 2L into 5M.",
+        "Chain 5H then cancel to S2 for the air dash.",
+        "Follow up with jM, jH mid-air.",
+        "End with S1 orb for maximum damage."
+      ],
+      "notes": "The air chain timing is strict. Practice the S2 > jM link in training mode."
+    },
+    {
+      "id": 7,
+      "champion": "Ahri",
+      "category": "Advanced",
+      "name": "Assist Extension",
+      "inputs": [
+        "5L",
+        "5M",
+        "Assist",
+        "5H",
+        "S1",
+        "Super"
+      ],
+      "description": "High-damage combo using partner assist for extension.",
+      "steps": [
+        "Start 5L > 5M.",
+        "Call assist during 5M.",
+        "Chain 5H into S1.",
+        "Finish with Super for max damage."
+      ],
+      "notes": "Assist timing is everything. Call it during the active frames of 5M."
+    },
+    {
+      "id": 8,
+      "champion": "Ahri",
+      "category": "Advanced",
+      "name": "Corner Carry",
+      "inputs": [
+        "2M",
+        "5H",
+        "S2",
+        "jL",
+        "jM",
+        "jH",
+        "S1",
+        "Super"
+      ],
+      "description": "Long corner carry combo using Spirit Rush.",
+      "steps": [
+        "Start low with 2M.",
+        "Launcher with 5H, cancel into S2.",
+        "Air chain jL > jM > jH.",
+        "Land with S1 then Super at the corner."
+      ],
+      "notes": "Super hits much harder in the corner. Save meter for this route."
+    },
+    {
+      "id": 9,
+      "champion": "Ahri",
+      "category": "Advanced",
+      "name": "Anti-Air Route",
+      "inputs": [
+        "S1",
+        "Dash",
+        "5M",
+        "5H",
+        "S2",
+        "Super"
+      ],
+      "description": "Punish jumping opponents with Ahri's orb.",
+      "steps": [
+        "Use S1 on reaction to a jump to anti-air.",
+        "Dash forward immediately.",
+        "Chain 5M > 5H, cancel to S2 then Super."
+      ],
+      "notes": "Only works if S1 hits the opponent while airborne."
+    },
+    {
+      "id": 10,
+      "champion": "Ahri",
+      "category": "Advanced",
+      "name": "Full Super Loop",
+      "inputs": [
+        "2L",
+        "5M",
+        "5H",
+        "S1",
+        "Super",
+        "Assist",
+        "S2"
+      ],
+      "description": "Maximum damage spending full meter.",
+      "steps": [
+        "Confirm 2L > 5M > 5H.",
+        "S1 orbiting hitbox.",
+        "Cancel into Super for big damage.",
+        "Call Assist mid-Super.",
+        "End with S2 air dash."
+      ],
+      "notes": "Requires full meter. Only use when the Super will finish the round."
+    },
+    {
+      "id": 11,
+      "champion": "Akali",
+      "category": "Easy",
+      "name": "Kunai Starter",
+      "inputs": [
+        "Q",
+        "5M",
+        "2H"
+      ],
+      "description": "Simple confirm after a close hit.",
+      "steps": [
+        "Open with Q (Kunai throw) to start pressure.",
+        "Link 5M as soon as the first hit lands.",
+        "Finish with 2H to launch the opponent."
+      ],
+      "notes": "Best for beginners – the timing window is forgiving."
+    },
+    {
+      "id": 12,
+      "champion": "Akali",
+      "category": "Easy",
+      "name": "Ground Chain",
+      "inputs": [
+        "5L",
+        "5M",
+        "5H",
+        "S1"
+      ],
+      "description": "Standard standing chain into Akali's smoke special.",
+      "steps": [
+        "5L to check range.",
+        "Chain 5M into 5H.",
+        "Cancel with S1 to enter smoke and reposition."
+      ],
+      "notes": "S1 places a smoke shroud – use it to force a mixup after the knockdown."
+    },
+    {
+      "id": 13,
+      "champion": "Akali",
+      "category": "Easy",
+      "name": "Low Confirm",
+      "inputs": [
+        "2L",
+        "2M",
+        "5H",
+        "Q"
+      ],
+      "description": "Low-hitting punish into launcher.",
+      "steps": [
+        "Hit 2L to start the low pressure.",
+        "Link 2M.",
+        "Stand and chain 5H.",
+        "Cancel to Q for the aerial follow-up window."
+      ],
+      "notes": "Make sure 2L connects before committing – it is unsafe on whiff."
+    },
+    {
+      "id": 14,
+      "champion": "Akali",
+      "category": "Easy",
+      "name": "Air Combo Basics",
+      "inputs": [
+        "5H",
+        "jM",
+        "jH",
+        "S1"
+      ],
+      "description": "Launcher into basic air combo.",
+      "steps": [
+        "Use 5H to launch the opponent airborne.",
+        "Jump up and hit jM then jH.",
+        "Cancel jH into S1 for the smoke landing."
+      ],
+      "notes": "Stay close to the opponent during the launcher to keep air followups clean."
+    },
+    {
+      "id": 15,
+      "champion": "Akali",
+      "category": "Easy",
+      "name": "Shroud Pressure",
+      "inputs": [
+        "S1",
+        "5L",
+        "5M",
+        "5H"
+      ],
+      "description": "Akali uses her smoke shroud to create safe pressure.",
+      "steps": [
+        "Activate S1 to enter shroud.",
+        "Hit 5L from smoke to start the chain.",
+        "Continue 5M > 5H freely."
+      ],
+      "notes": "Inside the shroud Akali becomes invisible briefly. Use this to open up defensive opponents."
+    },
+    {
+      "id": 16,
+      "champion": "Akali",
+      "category": "Advanced",
+      "name": "Shadow Reset",
+      "inputs": [
+        "2M",
+        "5H",
+        "Assist",
+        "Dash",
+        "Q",
+        "Super"
+      ],
+      "description": "High-damage route with assist extension.",
+      "steps": [
+        "Start with 2M into 5H.",
+        "Call your assist during the launcher.",
+        "Dash forward, cancel into Q.",
+        "Finish with Super."
+      ],
+      "notes": "Requires clean dash timing to avoid dropping the combo."
+    },
+    {
+      "id": 17,
+      "champion": "Akali",
+      "category": "Advanced",
+      "name": "Five Point Strike Loop",
+      "inputs": [
+        "5L",
+        "5M",
+        "5H",
+        "S2",
+        "jM",
+        "jH",
+        "Q",
+        "Super"
+      ],
+      "description": "Full damage route using S2 for aerial extension.",
+      "steps": [
+        "Ground chain 5L > 5M > 5H.",
+        "Cancel to S2 for the multi-hit burst.",
+        "Jump and extend with jM > jH.",
+        "Cancel to Q then Super."
+      ],
+      "notes": "S2 hits multiple times – delay the jump slightly to let all hits connect."
+    },
+    {
+      "id": 18,
+      "champion": "Akali",
+      "category": "Advanced",
+      "name": "Corner Smoke Trap",
+      "inputs": [
+        "2L",
+        "5M",
+        "S1",
+        "5H",
+        "S2",
+        "Super"
+      ],
+      "description": "Uses smoke shroud mid-combo to confuse then punish.",
+      "steps": [
+        "Low confirm with 2L > 5M.",
+        "Cancel to S1 to enter shroud.",
+        "Attack from smoke with 5H.",
+        "Chain S2 then Super."
+      ],
+      "notes": "The shroud entry can cause opponents to lose track of Akali's position."
+    },
+    {
+      "id": 19,
+      "champion": "Akali",
+      "category": "Advanced",
+      "name": "Tag Switch Extension",
+      "inputs": [
+        "5M",
+        "5H",
+        "Tag",
+        "5L",
+        "5M",
+        "S1"
+      ],
+      "description": "Mid-combo tag swap continuing pressure with second champion.",
+      "steps": [
+        "Run 5M > 5H.",
+        "Cancel into Tag to swap characters.",
+        "Continue with the new champion: 5L > 5M.",
+        "Finish with their S1."
+      ],
+      "notes": "The new champion continues the combo from wherever Akali left off."
+    },
+    {
+      "id": 20,
+      "champion": "Akali",
+      "category": "Advanced",
+      "name": "Full Bar Route",
+      "inputs": [
+        "2L",
+        "2M",
+        "5H",
+        "Q",
+        "jM",
+        "jH",
+        "S1",
+        "Super"
+      ],
+      "description": "Maximum damage route spending full meter.",
+      "steps": [
+        "Low start 2L > 2M.",
+        "Launcher with 5H, cancel to Q.",
+        "Air combo jM > jH.",
+        "S1 on landing then Super."
+      ],
+      "notes": "Only use this when you have full meter and the round can end here."
+    },
+    {
+      "id": 21,
+      "champion": "Blitzcrank",
+      "category": "Easy",
+      "name": "Grab Launch",
+      "inputs": [
+        "Q",
+        "5H",
+        "2H"
+      ],
+      "description": "Classic Blitzcrank confirm off a grabbed opponent.",
+      "steps": [
+        "Connect Q (Rocket Grab) to pull the opponent in.",
+        "Immediately follow with 5H.",
+        "End with 2H for the hard knockdown."
+      ],
+      "notes": "Only works if Q is confirmed. Do not throw Q blindly – very punishable on whiff."
+    },
+    {
+      "id": 22,
+      "champion": "Blitzcrank",
+      "category": "Easy",
+      "name": "Vapor Chain",
+      "inputs": [
+        "5L",
+        "5M",
+        "5H",
+        "S1"
+      ],
+      "description": "Ground chain that builds the Vapor Bar.",
+      "steps": [
+        "5L to start.",
+        "Chain 5M > 5H smoothly.",
+        "Cancel to S1 – once Vapor Bar is full, S1 gains a follow-up hit."
+      ],
+      "notes": "Build the Vapor Bar before the big punish for extra damage."
+    },
+    {
+      "id": 23,
+      "champion": "Blitzcrank",
+      "category": "Easy",
+      "name": "Power Fist Launch",
+      "inputs": [
+        "2L",
+        "2M",
+        "S2",
+        "5H"
+      ],
+      "description": "Low starter into Power Fist overhead.",
+      "steps": [
+        "Hit 2L > 2M to start low.",
+        "Cancel to S2 (Power Fist) for the overhead hit.",
+        "Follow up with 5H for the launch."
+      ],
+      "notes": "S2 can hit as an overhead – use it to catch opponents blocking low."
+    },
+    {
+      "id": 24,
+      "champion": "Blitzcrank",
+      "category": "Easy",
+      "name": "Corner Grab",
+      "inputs": [
+        "Q",
+        "5L",
+        "5M",
+        "5H",
+        "S1"
+      ],
+      "description": "Full chain after a corner grab.",
+      "steps": [
+        "Land Q grab in the corner.",
+        "Continue with 5L > 5M > 5H.",
+        "Cancel to S1 for the charged follow-up."
+      ],
+      "notes": "Corner Q setups deal significantly more damage – always push opponents there."
+    },
+    {
+      "id": 25,
+      "champion": "Blitzcrank",
+      "category": "Easy",
+      "name": "Vapor Burst",
+      "inputs": [
+        "5M",
+        "5H",
+        "S2",
+        "S1"
+      ],
+      "description": "Uses full Vapor Bar with S2 overhead for burst damage.",
+      "steps": [
+        "Build bar with 5M > 5H.",
+        "Cancel to S2 overhead.",
+        "Immediately follow S2 with S1 while Vapor Bar is full."
+      ],
+      "notes": "Full Vapor Bar unlocks bonus hits on both S1 and S2. Build it before this combo."
+    },
+    {
+      "id": 26,
+      "champion": "Blitzcrank",
+      "category": "Advanced",
+      "name": "Grab Full Chain",
+      "inputs": [
+        "Q",
+        "5L",
+        "5M",
+        "5H",
+        "S2",
+        "Assist",
+        "Super"
+      ],
+      "description": "Maximum damage punish off a confirmed grab.",
+      "steps": [
+        "Land Q grab.",
+        "Full chain 5L > 5M > 5H.",
+        "Cancel to S2 for overhead.",
+        "Call Assist for extra hits.",
+        "Finish with Super."
+      ],
+      "notes": "Spend meter here – a confirmed grab is one of your best punish windows."
+    },
+    {
+      "id": 27,
+      "champion": "Blitzcrank",
+      "category": "Advanced",
+      "name": "Strike-Throw Loop",
+      "inputs": [
+        "5L",
+        "5M",
+        "Throw",
+        "Q",
+        "5H",
+        "S1"
+      ],
+      "description": "Classic Blitzcrank mix-up between normal attacks and grab.",
+      "steps": [
+        "Start with 5L > 5M.",
+        "Instead of 5H, throw with Throw input.",
+        "If throw hits, Q immediately.",
+        "Continue 5H > S1."
+      ],
+      "notes": "This is the core Blitzcrank mix-up. Opponents must guess between blocking and teching."
+    },
+    {
+      "id": 28,
+      "champion": "Blitzcrank",
+      "category": "Advanced",
+      "name": "Full Vapor Burn",
+      "inputs": [
+        "5L",
+        "5M",
+        "5H",
+        "S1",
+        "S2",
+        "Super"
+      ],
+      "description": "Full combo spending Vapor Bar and Super.",
+      "steps": [
+        "Chain 5L > 5M > 5H to build Vapor Bar.",
+        "S1 with bonus hit from full bar.",
+        "Immediately S2 for overhead.",
+        "Super at the end."
+      ],
+      "notes": "Requires full Vapor Bar and full meter. Setup this situation deliberately."
+    },
+    {
+      "id": 29,
+      "champion": "Blitzcrank",
+      "category": "Advanced",
+      "name": "Assist Grab Extension",
+      "inputs": [
+        "Q",
+        "Assist",
+        "5M",
+        "5H",
+        "S2",
+        "Super"
+      ],
+      "description": "Uses partner assist to extend grab combos past normal limits.",
+      "steps": [
+        "Land Q grab.",
+        "Immediately call Assist.",
+        "While assist hits, resume with 5M > 5H.",
+        "End with S2 > Super."
+      ],
+      "notes": "The assist buys extra frames after the grab to continue the chain."
+    },
+    {
+      "id": 30,
+      "champion": "Blitzcrank",
+      "category": "Advanced",
+      "name": "Tag Grab Setup",
+      "inputs": [
+        "Q",
+        "5H",
+        "Tag",
+        "5L",
+        "5M",
+        "S1",
+        "Super"
+      ],
+      "description": "Grab into tag swap for the incoming champion to close out.",
+      "steps": [
+        "Land Q grab.",
+        "Hit 5H for the launcher.",
+        "Tag swap to second champion.",
+        "Continue 5L > 5M > S1.",
+        "Spend Super."
+      ],
+      "notes": "Tag after grab extends the punish window and lets you spend meter with a fresh champion."
+    },
+    {
+      "id": 31,
+      "champion": "Braum",
+      "category": "Easy",
+      "name": "Shield Advance",
+      "inputs": [
+        "5L",
+        "5M",
+        "5H",
+        "S1"
+      ],
+      "description": "Basic chain while advancing with Braum's shield.",
+      "steps": [
+        "Walk in with shield raised, then 5L.",
+        "Chain 5M > 5H.",
+        "Cancel to S1 for the shield bash."
+      ],
+      "notes": "Braum's shield converts incoming projectile damage to recoverable HP. Advance slowly."
+    },
+    {
+      "id": 32,
+      "champion": "Braum",
+      "category": "Easy",
+      "name": "Low Bash",
+      "inputs": [
+        "2L",
+        "2M",
+        "5H",
+        "S1"
+      ],
+      "description": "Low confirm into Braum's launcher.",
+      "steps": [
+        "Hit 2L > 2M.",
+        "Stand up into 5H for the launch.",
+        "Cancel to S1 for extra hits."
+      ],
+      "notes": "Braum's 2L has good range for his size – use it to start from a safe distance."
+    },
+    {
+      "id": 33,
+      "champion": "Braum",
+      "category": "Easy",
+      "name": "Command Grab Confirm",
+      "inputs": [
+        "S2",
+        "5M",
+        "5H",
+        "S1"
+      ],
+      "description": "Confirm after landing Braum's command grab.",
+      "steps": [
+        "Land S2 (command grab).",
+        "Immediately 5M after the opponent bounces.",
+        "Chain 5H.",
+        "Cancel to S1."
+      ],
+      "notes": "S2 command grab beats blocking. Use it when opponents stop pressing buttons."
+    },
+    {
+      "id": 34,
+      "champion": "Braum",
+      "category": "Easy",
+      "name": "Shield Wall Combo",
+      "inputs": [
+        "5M",
+        "S1",
+        "5H",
+        "S2"
+      ],
+      "description": "Uses Braum's shield during combo to absorb counterplay.",
+      "steps": [
+        "Hit 5M.",
+        "Activate S1 shield mid-combo.",
+        "Continue 5H after.",
+        "Grab with S2 if opponent tries to escape."
+      ],
+      "notes": "Shield activation mid-combo is unique to Braum and can surprise opponents."
+    },
+    {
+      "id": 35,
+      "champion": "Braum",
+      "category": "Easy",
+      "name": "Air Launcher Follow",
+      "inputs": [
+        "5H",
+        "jM",
+        "jH",
+        "S1"
+      ],
+      "description": "Launcher into basic air combo.",
+      "steps": [
+        "5H to launch.",
+        "Jump and hit jM > jH.",
+        "End with S1."
+      ],
+      "notes": "Braum is heavy so his air combo window is shorter than lighter characters."
+    },
+    {
+      "id": 36,
+      "champion": "Braum",
+      "category": "Advanced",
+      "name": "Shield Combo Extension",
+      "inputs": [
+        "5L",
+        "5M",
+        "5H",
+        "S1",
+        "Assist",
+        "S2",
+        "Super"
+      ],
+      "description": "Full damage combo using shield, assist, and grab.",
+      "steps": [
+        "Chain 5L > 5M > 5H.",
+        "S1 shield bash.",
+        "Call Assist for extension.",
+        "Land S2 grab.",
+        "Super to finish."
+      ],
+      "notes": "Braum's S2 grab in this context forces a mix-up the opponent cannot escape."
+    },
+    {
+      "id": 37,
+      "champion": "Braum",
+      "category": "Advanced",
+      "name": "Corner Shield Wall",
+      "inputs": [
+        "2L",
+        "5M",
+        "S1",
+        "5H",
+        "S2",
+        "Super"
+      ],
+      "description": "Corner combo that traps opponent between Braum and the wall.",
+      "steps": [
+        "Low confirm 2L > 5M.",
+        "S1 to push them to the corner.",
+        "5H launcher.",
+        "S2 grab they cannot escape.",
+        "Super."
+      ],
+      "notes": "The corner makes S2 unavoidable. Push them there early in the round."
+    },
+    {
+      "id": 38,
+      "champion": "Braum",
+      "category": "Advanced",
+      "name": "Unbreakable Tag",
+      "inputs": [
+        "5M",
+        "5H",
+        "Tag",
+        "5L",
+        "5M",
+        "S1",
+        "Super"
+      ],
+      "description": "Tag swap leveraging Braum's tankiness to close.",
+      "steps": [
+        "5M > 5H on Braum.",
+        "Tag swap.",
+        "New champion continues 5L > 5M.",
+        "S1 then Super."
+      ],
+      "notes": "Braum works well as an anchor – bring him in last with full meter."
+    },
+    {
+      "id": 39,
+      "champion": "Braum",
+      "category": "Advanced",
+      "name": "Recover Punish",
+      "inputs": [
+        "S2",
+        "Assist",
+        "5H",
+        "jM",
+        "jH",
+        "S1",
+        "Super"
+      ],
+      "description": "Full combo after landing Braum's command grab mid-game.",
+      "steps": [
+        "Land S2 command grab.",
+        "Call Assist immediately.",
+        "Resume with 5H launcher.",
+        "Air chain jM > jH.",
+        "S1 on landing, Super."
+      ],
+      "notes": "Command grab into Assist is one of Braum's highest damage punish tools."
+    },
+    {
+      "id": 40,
+      "champion": "Braum",
+      "category": "Advanced",
+      "name": "Full Chip Route",
+      "inputs": [
+        "5L",
+        "5M",
+        "5H",
+        "S1",
+        "S2",
+        "Super"
+      ],
+      "description": "Full chain into chip damage ending against defensive players.",
+      "steps": [
+        "Full chain 5L > 5M > 5H.",
+        "S1 for chip hits on block.",
+        "S2 command grab if they stop blocking.",
+        "Super on hit."
+      ],
+      "notes": "This route mixes chip damage and a grab to punish any defensive response."
+    },
+    {
+      "id": 41,
+      "champion": "Caitlyn",
+      "category": "Easy",
+      "name": "Headshot Chain",
+      "inputs": [
+        "5L",
+        "5M",
+        "5H",
+        "S1"
+      ],
+      "description": "Basic grounded chain into Caitlyn's net trap.",
+      "steps": [
+        "5L to start from mid-range.",
+        "Chain 5M > 5H.",
+        "Cancel to S1 to set a net trap."
+      ],
+      "notes": "S1 traps opponents after a knockdown. Use it to force wake-up guessing games."
+    },
+    {
+      "id": 42,
+      "champion": "Caitlyn",
+      "category": "Easy",
+      "name": "Sniper Confirm",
+      "inputs": [
+        "2L",
+        "2M",
+        "5H",
+        "S2"
+      ],
+      "description": "Low starter into Caitlyn's long-range rifle shot.",
+      "steps": [
+        "Low start 2L > 2M.",
+        "Stand up to 5H for launch.",
+        "Cancel to S2 for the distant shot."
+      ],
+      "notes": "S2 can hit mid-screen opponents you've sent flying. Very rewarding."
+    },
+    {
+      "id": 43,
+      "champion": "Caitlyn",
+      "category": "Easy",
+      "name": "Cupcake Trap",
+      "inputs": [
+        "5M",
+        "S1",
+        "5H",
+        "S2"
+      ],
+      "description": "Set a cupcake trap mid-combo for mind games.",
+      "steps": [
+        "5M to start.",
+        "S1 to place a trap.",
+        "Continue 5H.",
+        "S2 for the ranged finish."
+      ],
+      "notes": "Opponents who step on the cupcake take damage and are briefly stunned."
+    },
+    {
+      "id": 44,
+      "champion": "Caitlyn",
+      "category": "Easy",
+      "name": "Air Snipe",
+      "inputs": [
+        "5H",
+        "jM",
+        "jH",
+        "S2"
+      ],
+      "description": "Launcher into aerial rifle shot finish.",
+      "steps": [
+        "Launch with 5H.",
+        "Jump and hit jM > jH.",
+        "End with S2 for the air snipe hit."
+      ],
+      "notes": "S2 in the air covers a lot of screen space. Good for chasing."
+    },
+    {
+      "id": 45,
+      "champion": "Caitlyn",
+      "category": "Easy",
+      "name": "Piltover Combo",
+      "inputs": [
+        "2L",
+        "5M",
+        "5H",
+        "S1",
+        "S2"
+      ],
+      "description": "Mid-range confirm ending in double special.",
+      "steps": [
+        "2L > 5M for the low confirm.",
+        "5H launcher.",
+        "S1 net then S2 rifle shot."
+      ],
+      "notes": "Ending with both specials back-to-back creates a strong corner setup."
+    },
+    {
+      "id": 46,
+      "champion": "Caitlyn",
+      "category": "Advanced",
+      "name": "Full Trap Route",
+      "inputs": [
+        "5L",
+        "5M",
+        "S1",
+        "5H",
+        "S2",
+        "Assist",
+        "Super"
+      ],
+      "description": "Combo that sets a trap mid-sequence then finishes with Super.",
+      "steps": [
+        "5L > 5M.",
+        "S1 trap during combo.",
+        "5H launches opponent into trap.",
+        "S2 for extra screen control.",
+        "Assist > Super."
+      ],
+      "notes": "The trap detonating during the combo adds significant extra damage."
+    },
+    {
+      "id": 47,
+      "champion": "Caitlyn",
+      "category": "Advanced",
+      "name": "Zone Control Route",
+      "inputs": [
+        "2L",
+        "5M",
+        "5H",
+        "S1",
+        "S2",
+        "jH",
+        "Super"
+      ],
+      "description": "Full-screen zone control combo.",
+      "steps": [
+        "Low confirm 2L > 5M.",
+        "5H launch.",
+        "S1 trap on landing zone.",
+        "S2 for pressure.",
+        "Jump and jH into Super."
+      ],
+      "notes": "This route controls most of the screen. Best used when ahead on health."
+    },
+    {
+      "id": 48,
+      "champion": "Caitlyn",
+      "category": "Advanced",
+      "name": "Tag Snipe Setup",
+      "inputs": [
+        "5M",
+        "5H",
+        "Tag",
+        "Assist",
+        "S2",
+        "Super"
+      ],
+      "description": "Tag swap putting Caitlyn in position for a full-screen snipe.",
+      "steps": [
+        "5M > 5H.",
+        "Tag swap to partner.",
+        "Assist call from Caitlyn off-screen.",
+        "S2 rifle from the Caitlyn Assist.",
+        "New champion Super."
+      ],
+      "notes": "Caitlyn's Assist is a long-range shot – great as a zoning assist from off-screen."
+    },
+    {
+      "id": 49,
+      "champion": "Caitlyn",
+      "category": "Advanced",
+      "name": "Corner Lock",
+      "inputs": [
+        "S1",
+        "5L",
+        "5M",
+        "5H",
+        "S1",
+        "S2",
+        "Super"
+      ],
+      "description": "Full corner combo trapping opponent with net then spending Super.",
+      "steps": [
+        "Net pin opponent in corner with S1.",
+        "Full chain 5L > 5M > 5H.",
+        "S1 to retrap on landing.",
+        "S2 for the rifle hit.",
+        "Super to close out."
+      ],
+      "notes": "Corner plus net trap means opponent cannot escape. Very high damage situation."
+    },
+    {
+      "id": 50,
+      "champion": "Caitlyn",
+      "category": "Advanced",
+      "name": "Apex Predator",
+      "inputs": [
+        "2L",
+        "2M",
+        "5H",
+        "jM",
+        "jH",
+        "S1",
+        "S2",
+        "Super"
+      ],
+      "description": "Maximum damage route using all of Caitlyn's tools.",
+      "steps": [
+        "Low confirm 2L > 2M.",
+        "Launcher 5H.",
+        "Air chain jM > jH.",
+        "Landing S1 trap.",
+        "S2 into Super for full damage."
+      ],
+      "notes": "Requires full meter. This is Caitlyn's highest damage route."
+    },
+    {
+      "id": 51,
+      "champion": "Darius",
+      "category": "Easy",
+      "name": "Axe Punish",
+      "inputs": [
+        "5L",
+        "5M",
+        "5H",
+        "S1"
+      ],
+      "description": "Basic Darius chain into Crippling Strike.",
+      "steps": [
+        "5L to close distance.",
+        "Chain 5M > 5H.",
+        "Cancel to S1 (Crippling Strike) to slow and bleed the opponent."
+      ],
+      "notes": "Bleed stacks from S1 deal extra passive damage over time."
+    },
+    {
+      "id": 52,
+      "champion": "Darius",
+      "category": "Easy",
+      "name": "Low Cleave",
+      "inputs": [
+        "2L",
+        "2M",
+        "5H",
+        "S2"
+      ],
+      "description": "Low starter into Apprehend.",
+      "steps": [
+        "Hit 2L > 2M.",
+        "Stand and chain 5H.",
+        "Cancel to S2 (Apprehend) to pull opponent in."
+      ],
+      "notes": "Apprehend disables defensive tools even as an assist. Very powerful tool."
+    },
+    {
+      "id": 53,
+      "champion": "Darius",
+      "category": "Easy",
+      "name": "Hemorrhage Stack",
+      "inputs": [
+        "5M",
+        "5H",
+        "S1",
+        "5L",
+        "S1"
+      ],
+      "description": "Stack bleed multiple times with repeated S1 cancels.",
+      "steps": [
+        "5M > 5H.",
+        "S1 for first bleed stack.",
+        "5L to link.",
+        "S1 again for second stack."
+      ],
+      "notes": "5 bleed stacks triggers Noxian Might, massively boosting damage. Build toward this."
+    },
+    {
+      "id": 54,
+      "champion": "Darius",
+      "category": "Easy",
+      "name": "Shoulder Slam Start",
+      "inputs": [
+        "Dash",
+        "5M",
+        "5H",
+        "S1"
+      ],
+      "description": "Forward dash to close gap then punish.",
+      "steps": [
+        "Dash forward aggressively.",
+        "Hit 5M immediately after landing.",
+        "Chain 5H.",
+        "Cancel to S1."
+      ],
+      "notes": "Darius has slow movement – use dash to close space before opponents can zone you."
+    },
+    {
+      "id": 55,
+      "champion": "Darius",
+      "category": "Easy",
+      "name": "Corner Axe",
+      "inputs": [
+        "5L",
+        "5M",
+        "5H",
+        "S2",
+        "S1"
+      ],
+      "description": "Push opponent to corner then use Apprehend to prevent escape.",
+      "steps": [
+        "Chain 5L > 5M > 5H.",
+        "S2 Apprehend to drag them back.",
+        "S1 Crippling Strike for bleed."
+      ],
+      "notes": "S2 Apprehend is perfect for catching opponents who try to dash away."
+    },
+    {
+      "id": 56,
+      "champion": "Darius",
+      "category": "Advanced",
+      "name": "Axe Finish",
+      "inputs": [
+        "2L",
+        "5M",
+        "5H",
+        "214H"
+      ],
+      "description": "Heavy punish combo with strong corner carry.",
+      "steps": [
+        "Confirm 2L.",
+        "Chain 5M > 5H.",
+        "Use 214H as the finisher."
+      ],
+      "notes": "Delay the finisher slightly so the last hit connects cleanly."
+    },
+    {
+      "id": 57,
+      "champion": "Darius",
+      "category": "Advanced",
+      "name": "Apprehend Extension",
+      "inputs": [
+        "S2",
+        "5L",
+        "5M",
+        "5H",
+        "S1",
+        "Assist",
+        "Super"
+      ],
+      "description": "Full combo from Apprehend punish.",
+      "steps": [
+        "Land S2 Apprehend.",
+        "Full chain 5L > 5M > 5H.",
+        "S1 bleed.",
+        "Assist extension.",
+        "Super."
+      ],
+      "notes": "S2 Apprehend can be charged for extra range. Charge it in neutral."
+    },
+    {
+      "id": 58,
+      "champion": "Darius",
+      "category": "Advanced",
+      "name": "Hemorrhage Super",
+      "inputs": [
+        "5L",
+        "5M",
+        "S1",
+        "5M",
+        "S1",
+        "5H",
+        "S1",
+        "Super"
+      ],
+      "description": "Max bleed stacks then explode with Super.",
+      "steps": [
+        "5L > 5M.",
+        "S1 bleed 1.",
+        "5M again.",
+        "S1 bleed 2.",
+        "5H into S1 bleed 3.",
+        "Super while stacks are active."
+      ],
+      "notes": "5 stack Noxian Might makes Super deal massive bonus damage."
+    },
+    {
+      "id": 59,
+      "champion": "Darius",
+      "category": "Advanced",
+      "name": "Tag Annihilation",
+      "inputs": [
+        "5M",
+        "5H",
+        "Tag",
+        "5L",
+        "5M",
+        "S1",
+        "Super"
+      ],
+      "description": "Tag swap leveraging Darius bleed support.",
+      "steps": [
+        "5M > 5H on Darius.",
+        "Tag to second champion.",
+        "Continue 5L > 5M.",
+        "S1 bleed still active from Darius.",
+        "Super."
+      ],
+      "notes": "Darius bleed stacks persist through tag swaps."
+    },
+    {
+      "id": 60,
+      "champion": "Darius",
+      "category": "Advanced",
+      "name": "Full Noxian Might",
+      "inputs": [
+        "2L",
+        "5M",
+        "5H",
+        "S2",
+        "Assist",
+        "S1",
+        "Super"
+      ],
+      "description": "Maximum damage when Noxian Might is active.",
+      "steps": [
+        "2L > 5M > 5H.",
+        "S2 Apprehend.",
+        "Assist extension.",
+        "S1 bleed.",
+        "Super during Noxian Might window."
+      ],
+      "notes": "Only attempt this when at 5 bleed stacks. The damage is exceptional."
+    },
+    {
+      "id": 61,
+      "champion": "Ekko",
+      "category": "Easy",
+      "name": "Timewinder Starter",
+      "inputs": [
+        "5L",
+        "5M",
+        "5H",
+        "S1"
+      ],
+      "description": "Basic Ekko chain into Timewinder (Z-Drive Paradigm).",
+      "steps": [
+        "5L to start pressure.",
+        "Chain 5M > 5H.",
+        "Cancel to S1 for the Timewinder out and back."
+      ],
+      "notes": "S1 hits going forward and again coming back. Both hits deal damage."
+    },
+    {
+      "id": 62,
+      "champion": "Ekko",
+      "category": "Easy",
+      "name": "Low Time Burst",
+      "inputs": [
+        "2L",
+        "2M",
+        "5H",
+        "S2"
+      ],
+      "description": "Low confirm into Phase Dive for aerial positioning.",
+      "steps": [
+        "2L > 2M low start.",
+        "Stand and 5H for the launcher.",
+        "S2 Phase Dive for the air follow-up."
+      ],
+      "notes": "Phase Dive (S2) lets Ekko dash through the opponent. Great for crossing up."
+    },
+    {
+      "id": 63,
+      "champion": "Ekko",
+      "category": "Easy",
+      "name": "Air Combo Basics",
+      "inputs": [
+        "5H",
+        "jL",
+        "jM",
+        "jH",
+        "S1"
+      ],
+      "description": "Launcher into clean air chain.",
+      "steps": [
+        "5H to launch.",
+        "Jump up: jL > jM > jH.",
+        "End with S1 Timewinder."
+      ],
+      "notes": "Ekko's air combo is fast – do not delay between air hits."
+    },
+    {
+      "id": 64,
+      "champion": "Ekko",
+      "category": "Easy",
+      "name": "Phase Cross",
+      "inputs": [
+        "5M",
+        "S2",
+        "5L",
+        "5M",
+        "5H"
+      ],
+      "description": "Mid-combo cross-up using Phase Dive to hit from behind.",
+      "steps": [
+        "5M.",
+        "S2 Phase Dive to teleport through opponent.",
+        "Hit 5L > 5M > 5H from the other side."
+      ],
+      "notes": "Crossing up resets the opponent's block direction. Very confusing for new players."
+    },
+    {
+      "id": 65,
+      "champion": "Ekko",
+      "category": "Easy",
+      "name": "Rewind Pressure",
+      "inputs": [
+        "5L",
+        "5M",
+        "5H",
+        "S1",
+        "Dash",
+        "5L"
+      ],
+      "description": "Continues pressure after Timewinder return hit.",
+      "steps": [
+        "Chain 5L > 5M > 5H.",
+        "S1 Timewinder – wait for the return hit.",
+        "Dash in and start 5L again."
+      ],
+      "notes": "The return hit of S1 gives a guaranteed follow-up window. Always capitalize."
+    },
+    {
+      "id": 66,
+      "champion": "Ekko",
+      "category": "Advanced",
+      "name": "Chronobreak Loop",
+      "inputs": [
+        "2M",
+        "5H",
+        "jM",
+        "jH",
+        "Dash",
+        "Super"
+      ],
+      "description": "Stylish air combo with Super finisher.",
+      "steps": [
+        "Low 2M.",
+        "5H launcher.",
+        "Jump: jM > jH.",
+        "Dash back to ground.",
+        "Immediately Super."
+      ],
+      "notes": "Delay jH slightly after jM for the clean link."
+    },
+    {
+      "id": 67,
+      "champion": "Ekko",
+      "category": "Advanced",
+      "name": "Phase Dive Loop",
+      "inputs": [
+        "5L",
+        "5M",
+        "S2",
+        "jM",
+        "jH",
+        "S1",
+        "Super"
+      ],
+      "description": "Cross-up into air combo then Super.",
+      "steps": [
+        "5L > 5M.",
+        "S2 Phase Dive through opponent.",
+        "Air jM > jH.",
+        "S1 Timewinder on landing.",
+        "Super."
+      ],
+      "notes": "Crossing mid-air causes the S1 return hit to also cross up. Very disorienting."
+    },
+    {
+      "id": 68,
+      "champion": "Ekko",
+      "category": "Advanced",
+      "name": "Assist Time Extension",
+      "inputs": [
+        "2L",
+        "5M",
+        "Assist",
+        "5H",
+        "jM",
+        "jH",
+        "S1",
+        "Super"
+      ],
+      "description": "Assist call extends standard air combo for huge damage.",
+      "steps": [
+        "2L > 5M.",
+        "Call Assist mid-5M.",
+        "5H launcher while Assist hits.",
+        "Air jM > jH.",
+        "S1 then Super."
+      ],
+      "notes": "Ekko plus assist creates very long combo routes. Best assist synergy character."
+    },
+    {
+      "id": 69,
+      "champion": "Ekko",
+      "category": "Advanced",
+      "name": "Tag Rewind Setup",
+      "inputs": [
+        "5M",
+        "5H",
+        "Tag",
+        "Assist",
+        "S1",
+        "Super"
+      ],
+      "description": "Tag swap using Ekko's Assist to cover partner's entry.",
+      "steps": [
+        "5M > 5H.",
+        "Tag swap.",
+        "Ekko Assist comes in from off-screen.",
+        "New champion S1.",
+        "Super."
+      ],
+      "notes": "Ekko's Assist is one of the best in the game for combo extension. Use it liberally."
+    },
+    {
+      "id": 70,
+      "champion": "Ekko",
+      "category": "Advanced",
+      "name": "Full Chronobreak",
+      "inputs": [
+        "2L",
+        "5M",
+        "5H",
+        "S2",
+        "jL",
+        "jM",
+        "jH",
+        "S1",
+        "Super"
+      ],
+      "description": "Maximum damage route using all of Ekko's kit.",
+      "steps": [
+        "2L > 5M.",
+        "5H launcher.",
+        "S2 Phase Dive air entry.",
+        "Air jL > jM > jH.",
+        "S1 on landing.",
+        "Super."
+      ],
+      "notes": "Ekko's best route. Requires practice but deals top damage in the game."
+    },
+    {
+      "id": 71,
+      "champion": "Illaoi",
+      "category": "Easy",
+      "name": "Tentacle Slam",
+      "inputs": [
+        "5L",
+        "5M",
+        "5H",
+        "S1"
+      ],
+      "description": "Basic chain summoning a Tentacle for extra pressure.",
+      "steps": [
+        "5L > 5M > 5H.",
+        "Cancel to S1 to slam a Tentacle onto the field.",
+        "Tentacle stays active for follow-up hits."
+      ],
+      "notes": "Active Tentacles power up Illaoi's specials significantly. Always have one out."
+    },
+    {
+      "id": 72,
+      "champion": "Illaoi",
+      "category": "Easy",
+      "name": "Low Prophet",
+      "inputs": [
+        "2L",
+        "2M",
+        "5H",
+        "S2"
+      ],
+      "description": "Low confirm into Tentacle summon.",
+      "steps": [
+        "Hit 2L > 2M.",
+        "Stand into 5H for launch.",
+        "S2 to summon multiple Tentacles."
+      ],
+      "notes": "Multiple Tentacles on screen create massive damage extension opportunities."
+    },
+    {
+      "id": 73,
+      "champion": "Illaoi",
+      "category": "Easy",
+      "name": "Kraken Starter",
+      "inputs": [
+        "5M",
+        "5H",
+        "S1",
+        "5L",
+        "5M"
+      ],
+      "description": "Tentacle extended pressure chain.",
+      "steps": [
+        "5M > 5H.",
+        "S1 Tentacle slam.",
+        "While Tentacle is active, continue 5L > 5M.",
+        "Tentacle hits add bonus damage."
+      ],
+      "notes": "Active Tentacles automatically attack when opponents are near them."
+    },
+    {
+      "id": 74,
+      "champion": "Illaoi",
+      "category": "Easy",
+      "name": "Soul Grab",
+      "inputs": [
+        "S2",
+        "5L",
+        "5M",
+        "5H"
+      ],
+      "description": "Start with Illaoi's soul grab then continue chain.",
+      "steps": [
+        "S2 to grab opponent's soul and place it on the field.",
+        "5L > 5M > 5H while soul is active.",
+        "Tentacles hit the soul for bonus damage."
+      ],
+      "notes": "Soul orb takes damage from Tentacles. Opponents must destroy their own soul or take massive chip."
+    },
+    {
+      "id": 75,
+      "champion": "Illaoi",
+      "category": "Easy",
+      "name": "Air Slam",
+      "inputs": [
+        "5H",
+        "jM",
+        "jH",
+        "S1"
+      ],
+      "description": "Launch into aerial follow-up near a Tentacle.",
+      "steps": [
+        "5H launcher.",
+        "Air jM > jH.",
+        "S1 slam near a Tentacle for bonus hit."
+      ],
+      "notes": "A nearby Tentacle automatically follows up the slam for a free extra hit."
+    },
+    {
+      "id": 76,
+      "champion": "Illaoi",
+      "category": "Advanced",
+      "name": "Tentacle Army",
+      "inputs": [
+        "5L",
+        "5M",
+        "5H",
+        "S2",
+        "S1",
+        "Assist",
+        "Super"
+      ],
+      "description": "Fill the screen with Tentacles then spend Super.",
+      "steps": [
+        "Chain 5L > 5M > 5H.",
+        "S2 to summon multiple Tentacles.",
+        "S1 for another Tentacle slam.",
+        "Assist call.",
+        "Super with 3+ Tentacles active."
+      ],
+      "notes": "Each active Tentacle adds bonus hits to the Super. More is better."
+    },
+    {
+      "id": 77,
+      "champion": "Illaoi",
+      "category": "Advanced",
+      "name": "Soul Punishment",
+      "inputs": [
+        "S2",
+        "5L",
+        "5M",
+        "5H",
+        "S1",
+        "Assist",
+        "Super"
+      ],
+      "description": "Full damage route when soul orb is active.",
+      "steps": [
+        "Land S2 soul grab.",
+        "5L > 5M > 5H.",
+        "S1 Tentacle slam.",
+        "Assist extension.",
+        "Super – Tentacles hit soul for massive bonus."
+      ],
+      "notes": "Soul plus multiple Tentacles plus Super is Illaoi's highest damage scenario."
+    },
+    {
+      "id": 78,
+      "champion": "Illaoi",
+      "category": "Advanced",
+      "name": "Corner Tentacle Lock",
+      "inputs": [
+        "2L",
+        "5M",
+        "5H",
+        "S2",
+        "S1",
+        "S1",
+        "Super"
+      ],
+      "description": "Stack Tentacles in corner then punish.",
+      "steps": [
+        "Low confirm 2L > 5M > 5H.",
+        "S2 summon.",
+        "Two S1 slams to fill corner with Tentacles.",
+        "Super."
+      ],
+      "notes": "Cornered opponents cannot avoid Tentacle activation. The DPS here is extreme."
+    },
+    {
+      "id": 79,
+      "champion": "Illaoi",
+      "category": "Advanced",
+      "name": "Kraken Unleashed",
+      "inputs": [
+        "5M",
+        "5H",
+        "S1",
+        "S2",
+        "Tag",
+        "Super"
+      ],
+      "description": "Setup Tentacles then tag swap – Tentacles still assist new champion.",
+      "steps": [
+        "5M > 5H.",
+        "S1 and S2 to fill stage with Tentacles.",
+        "Tag to second champion.",
+        "Super – Illaoi's Tentacles still hit."
+      ],
+      "notes": "Tentacles persist after tag swap. Second champion gets free bonus damage."
+    },
+    {
+      "id": 80,
+      "champion": "Illaoi",
+      "category": "Advanced",
+      "name": "Full Eldritch Route",
+      "inputs": [
+        "2L",
+        "2M",
+        "5H",
+        "S2",
+        "jM",
+        "jH",
+        "S1",
+        "Super"
+      ],
+      "description": "Illaoi's maximum damage route combining air combo with Tentacle army.",
+      "steps": [
+        "Low confirm 2L > 2M.",
+        "5H launcher.",
+        "S2 Tentacles summoned.",
+        "Air jM > jH.",
+        "S1 slam on landing.",
+        "Super."
+      ],
+      "notes": "Air Tentacle summon is Illaoi's most advanced technique. Takes practice."
+    },
+    {
+      "id": 81,
+      "champion": "Jinx",
+      "category": "Easy",
+      "name": "Pow-Pow Chain",
+      "inputs": [
+        "5L",
+        "5M",
+        "5H",
+        "S1"
+      ],
+      "description": "Basic Jinx chain using her minigun (Pow-Pow).",
+      "steps": [
+        "5L to start pressure.",
+        "Chain 5M > 5H.",
+        "Cancel to S1 (Pow-Pow burst)."
+      ],
+      "notes": "Jinx starts in minigun mode. Zap gauge builds as you attack – watch it."
+    },
+    {
+      "id": 82,
+      "champion": "Jinx",
+      "category": "Easy",
+      "name": "Zap Confirm",
+      "inputs": [
+        "S2",
+        "5L",
+        "5M",
+        "5H"
+      ],
+      "description": "Open with Zap Gun discharge then continue chain.",
+      "steps": [
+        "Full Zap gauge needed. Activate S2 for the Zap Gun shot.",
+        "5L > 5M > 5H on confirmed hit."
+      ],
+      "notes": "Full Zap gauge gives S2 a longer, harder hitting version. Build gauge before using."
+    },
+    {
+      "id": 83,
+      "champion": "Jinx",
+      "category": "Easy",
+      "name": "Rocket Confirm",
+      "inputs": [
+        "2L",
+        "2M",
+        "5H",
+        "S1"
+      ],
+      "description": "Low starter into rocket cancel.",
+      "steps": [
+        "2L > 2M low.",
+        "Stand into 5H.",
+        "S1 rocket fire."
+      ],
+      "notes": "S1 switches between minigun and rocket. Track which mode you are in."
+    },
+    {
+      "id": 84,
+      "champion": "Jinx",
+      "category": "Easy",
+      "name": "Full Zap Burst",
+      "inputs": [
+        "5M",
+        "5H",
+        "S2",
+        "5L",
+        "5M"
+      ],
+      "description": "Discharge Zap gauge during combo for bonus damage.",
+      "steps": [
+        "5M > 5H.",
+        "Full Zap S2 discharge.",
+        "Continue 5L > 5M while opponent is stunned."
+      ],
+      "notes": "Full Zap stun gives extra combo time. Very rewarding when timed correctly."
+    },
+    {
+      "id": 85,
+      "champion": "Jinx",
+      "category": "Easy",
+      "name": "Air Rocket",
+      "inputs": [
+        "5H",
+        "jM",
+        "jH",
+        "S1"
+      ],
+      "description": "Launcher into aerial rocket finish.",
+      "steps": [
+        "5H to launch.",
+        "Air jM > jH.",
+        "S1 rocket in the air."
+      ],
+      "notes": "Rocket mode S1 has more range than minigun. Good for aerial hits."
+    },
+    {
+      "id": 86,
+      "champion": "Jinx",
+      "category": "Advanced",
+      "name": "Rocket Barrage",
+      "inputs": [
+        "2L",
+        "5M",
+        "Assist",
+        "jH",
+        "236H",
+        "Super"
+      ],
+      "description": "Full screen pressure with huge corner damage.",
+      "steps": [
+        "Confirm 2L > 5M.",
+        "Call Assist simultaneously.",
+        "Jump-cancel into jH.",
+        "Land and cancel to 236H.",
+        "Super for max damage."
+      ],
+      "notes": "Assist call timing during 5M is strict. Practice separately."
+    },
+    {
+      "id": 87,
+      "champion": "Jinx",
+      "category": "Advanced",
+      "name": "Zap Super Combo",
+      "inputs": [
+        "5L",
+        "5M",
+        "5H",
+        "S2",
+        "Assist",
+        "Super"
+      ],
+      "description": "Full bar Zap discharge into Super.",
+      "steps": [
+        "Build Zap: 5L > 5M > 5H.",
+        "Full S2 Zap discharge.",
+        "Assist extension.",
+        "Super at max damage."
+      ],
+      "notes": "Full Zap stun into Super is massive damage. Save meter for this."
+    },
+    {
+      "id": 88,
+      "champion": "Jinx",
+      "category": "Advanced",
+      "name": "Weapon Switch",
+      "inputs": [
+        "5L",
+        "5M",
+        "S1",
+        "5H",
+        "S1",
+        "Assist",
+        "Super"
+      ],
+      "description": "Switch from minigun to rocket mode mid-combo.",
+      "steps": [
+        "Minigun: 5L > 5M.",
+        "S1 to switch to rocket mode.",
+        "5H in rocket mode.",
+        "S1 rocket shot.",
+        "Assist > Super."
+      ],
+      "notes": "Switching weapon modes during a combo adds damage and surprises opponents."
+    },
+    {
+      "id": 89,
+      "champion": "Jinx",
+      "category": "Advanced",
+      "name": "Corner Bomb Drop",
+      "inputs": [
+        "2L",
+        "5M",
+        "5H",
+        "S1",
+        "S2",
+        "Super"
+      ],
+      "description": "Corner combo using both specials in sequence.",
+      "steps": [
+        "Low confirm 2L > 5M > 5H.",
+        "S1 rocket hit.",
+        "S2 Zap discharge.",
+        "Super in corner."
+      ],
+      "notes": "S1 plus S2 back-to-back in the corner is Jinx's biggest punish."
+    },
+    {
+      "id": 90,
+      "champion": "Jinx",
+      "category": "Advanced",
+      "name": "Super Mega Death Rocket",
+      "inputs": [
+        "5L",
+        "5M",
+        "5H",
+        "S2",
+        "Assist",
+        "S1",
+        "Super"
+      ],
+      "description": "Jinx's full damage route spending everything.",
+      "steps": [
+        "Full chain 5L > 5M > 5H.",
+        "S2 Zap stun.",
+        "Assist extension.",
+        "S1 rocket.",
+        "Super rocket for max hit."
+      ],
+      "notes": "Full bar required. This is Jinx's maximum damage combo."
+    },
+    {
+      "id": 91,
+      "champion": "Teemo",
+      "category": "Easy",
+      "name": "Blinding Dart",
+      "inputs": [
+        "5L",
+        "5M",
+        "S1",
+        "5H"
+      ],
+      "description": "Basic Teemo chain using Blinding Dart to blind the opponent.",
+      "steps": [
+        "5L to start.",
+        "Chain 5M.",
+        "S1 Blinding Dart to apply blind.",
+        "Continue 5H during the blind stun."
+      ],
+      "notes": "Blinded opponents have reduced visibility. Use this window to set mushroom traps."
+    },
+    {
+      "id": 92,
+      "champion": "Teemo",
+      "category": "Easy",
+      "name": "Mushroom Trap Setup",
+      "inputs": [
+        "5M",
+        "5H",
+        "S2",
+        "Dash",
+        "5L"
+      ],
+      "description": "Place a mushroom trap during a combo to create ongoing hazards.",
+      "steps": [
+        "5M > 5H.",
+        "S2 to plant a mushroom on the current position.",
+        "Dash away.",
+        "5L to continue pressure."
+      ],
+      "notes": "Mushrooms are invisible to opponents and trigger automatically when stepped on."
+    },
+    {
+      "id": 93,
+      "champion": "Teemo",
+      "category": "Easy",
+      "name": "Stealth Float",
+      "inputs": [
+        "S1",
+        "5L",
+        "5M",
+        "5H",
+        "S2"
+      ],
+      "description": "Activate Teemo's stealth then strike.",
+      "steps": [
+        "Stand still briefly to enter camouflage (S1 passive).",
+        "Burst out with 5L.",
+        "Chain 5M > 5H.",
+        "S2 mushroom plant."
+      ],
+      "notes": "Camouflage grants Stealth if Teemo stays still briefly. Opponents cannot react."
+    },
+    {
+      "id": 94,
+      "champion": "Teemo",
+      "category": "Easy",
+      "name": "Float Combo",
+      "inputs": [
+        "5H",
+        "jM",
+        "jH",
+        "S1"
+      ],
+      "description": "Launcher into slow float aerial combo.",
+      "steps": [
+        "5H launch.",
+        "Jump – Teemo floats slowly.",
+        "Hit jM > jH in the air.",
+        "S1 dart from the air."
+      ],
+      "notes": "Teemo floats after jumping – use this to extend air combos longer than other characters."
+    },
+    {
+      "id": 95,
+      "champion": "Teemo",
+      "category": "Easy",
+      "name": "Noxious Trap",
+      "inputs": [
+        "2L",
+        "5M",
+        "5H",
+        "S2",
+        "S2"
+      ],
+      "description": "Double mushroom placement after confirming a hit.",
+      "steps": [
+        "Confirm 2L > 5M > 5H.",
+        "S2 first mushroom at opponent's feet.",
+        "S2 second mushroom nearby."
+      ],
+      "notes": "Two mushrooms create a large hazard zone. Great for wake-up situations."
+    },
+    {
+      "id": 96,
+      "champion": "Teemo",
+      "category": "Advanced",
+      "name": "Toxic Zone",
+      "inputs": [
+        "5L",
+        "5M",
+        "S2",
+        "5H",
+        "S1",
+        "Assist",
+        "Super"
+      ],
+      "description": "Mushroom field plus full combo into Super.",
+      "steps": [
+        "5L > 5M.",
+        "S2 plant mushroom.",
+        "5H over the mushroom zone.",
+        "S1 dart.",
+        "Assist.",
+        "Super."
+      ],
+      "notes": "Mushroom detonating during the combo adds bonus poison damage."
+    },
+    {
+      "id": 97,
+      "champion": "Teemo",
+      "category": "Advanced",
+      "name": "Invisible Strike",
+      "inputs": [
+        "S1",
+        "2L",
+        "5M",
+        "5H",
+        "S2",
+        "Super"
+      ],
+      "description": "Full combo starting from Teemo's stealth camouflage.",
+      "steps": [
+        "Enter stealth.",
+        "Burst 2L from invisible.",
+        "Continue 5M > 5H.",
+        "S2 mushroom.",
+        "Super."
+      ],
+      "notes": "Starting combo from stealth gives guaranteed first hit – opponent cannot see the opening."
+    },
+    {
+      "id": 98,
+      "champion": "Teemo",
+      "category": "Advanced",
+      "name": "Mushroom Maze",
+      "inputs": [
+        "5M",
+        "5H",
+        "S2",
+        "Dash",
+        "S2",
+        "Dash",
+        "S2"
+      ],
+      "description": "Saturate the stage with mushrooms for long-term zone control.",
+      "steps": [
+        "5M > 5H.",
+        "S2 first mushroom.",
+        "Dash to new position.",
+        "S2 second mushroom.",
+        "Dash.",
+        "S2 third mushroom."
+      ],
+      "notes": "Three mushrooms across the stage limit opponent movement significantly."
+    },
+    {
+      "id": 99,
+      "champion": "Teemo",
+      "category": "Advanced",
+      "name": "Sniper Float",
+      "inputs": [
+        "2L",
+        "5M",
+        "5H",
+        "jM",
+        "jH",
+        "S1",
+        "S2",
+        "Super"
+      ],
+      "description": "Air combo using Teemo's unique floating jump.",
+      "steps": [
+        "Confirm 2L > 5M.",
+        "5H launcher.",
+        "Float air: jM > jH.",
+        "S1 dart from high.",
+        "S2 on landing.",
+        "Super."
+      ],
+      "notes": "Teemo's float means air combos can last longer than any other character."
+    },
+    {
+      "id": 100,
+      "champion": "Teemo",
+      "category": "Advanced",
+      "name": "Teleport Trap Combo",
+      "inputs": [
+        "5L",
+        "5M",
+        "S1",
+        "5H",
+        "S2",
+        "Tag",
+        "Super"
+      ],
+      "description": "Uses Teemo's zone teleport to reposition mid-combo.",
+      "steps": [
+        "5L > 5M.",
+        "S1 dart plus teleport to mushroom zone.",
+        "5H from new position.",
+        "S2 fresh mushroom.",
+        "Tag for partner Super."
+      ],
+      "notes": "Teleporting to a mushroom zone mid-combo is one of Teemo's most unique tricks."
+    },
+    {
+      "id": 101,
+      "champion": "Vi",
+      "category": "Easy",
+      "name": "Vault Breaker Confirm",
+      "inputs": [
+        "5L",
+        "5M",
+        "Q",
+        "5H"
+      ],
+      "description": "Basic punish route using Vi's charge attack.",
+      "steps": [
+        "Open with 5L.",
+        "Chain 5M.",
+        "Cancel into Q (Vault Breaker) for the dash.",
+        "End with 5H for knockdown."
+      ],
+      "notes": "Q must be cancelled early or the startup is too slow to connect."
+    },
+    {
+      "id": 102,
+      "champion": "Vi",
+      "category": "Easy",
+      "name": "Low Punch",
+      "inputs": [
+        "2L",
+        "2M",
+        "5H",
+        "S1"
+      ],
+      "description": "Low hitting combo into Excessive Force.",
+      "steps": [
+        "2L > 2M low start.",
+        "Stand up into 5H launcher.",
+        "S1 Excessive Force for the big hit."
+      ],
+      "notes": "Excessive Force (S1) is Vi's hardest hitting normal. Always end with it."
+    },
+    {
+      "id": 103,
+      "champion": "Vi",
+      "category": "Easy",
+      "name": "Charge Punish",
+      "inputs": [
+        "Q",
+        "5L",
+        "5M",
+        "5H"
+      ],
+      "description": "Full chain after landing a Vault Breaker charge punch.",
+      "steps": [
+        "Land Q Vault Breaker.",
+        "Immediately 5L.",
+        "Chain 5M > 5H."
+      ],
+      "notes": "Q charge punch on hit gives a guaranteed follow-up window."
+    },
+    {
+      "id": 104,
+      "champion": "Vi",
+      "category": "Easy",
+      "name": "Boxing Chain",
+      "inputs": [
+        "5M",
+        "5H",
+        "S1",
+        "5L",
+        "5M"
+      ],
+      "description": "Vi's boxing-style chain with Excessive Force loop.",
+      "steps": [
+        "5M > 5H.",
+        "S1 Excessive Force for big hit.",
+        "5L to link.",
+        "5M to close the chain."
+      ],
+      "notes": "Vi's boxing mechanics reward looping her hits. S1 is central to her kit."
+    },
+    {
+      "id": 105,
+      "champion": "Vi",
+      "category": "Easy",
+      "name": "Air Launcher",
+      "inputs": [
+        "5H",
+        "jM",
+        "jH",
+        "S1"
+      ],
+      "description": "Standard launch into air combo.",
+      "steps": [
+        "5H to launch.",
+        "Air jM > jH.",
+        "S1 Excessive Force on landing."
+      ],
+      "notes": "Vi has strong air normals. Her air combo hits hard even without extensions."
+    },
+    {
+      "id": 106,
+      "champion": "Vi",
+      "category": "Advanced",
+      "name": "Assault and Battery",
+      "inputs": [
+        "2L",
+        "5M",
+        "Q",
+        "jH",
+        "S1",
+        "Super"
+      ],
+      "description": "Vi's full damage combo into her Super.",
+      "steps": [
+        "2L > 5M.",
+        "Q dash punch.",
+        "Jump cancel into jH.",
+        "S1 landing.",
+        "Super."
+      ],
+      "notes": "Vi's Super (Assault and Battery) pins a single target. Very powerful combo ender."
+    },
+    {
+      "id": 107,
+      "champion": "Vi",
+      "category": "Advanced",
+      "name": "Blitzcrank Synergy",
+      "inputs": [
+        "5L",
+        "5M",
+        "Assist",
+        "Q",
+        "jM",
+        "jH",
+        "S1",
+        "Super"
+      ],
+      "description": "Vi and Blitzcrank are a top team in the game.",
+      "steps": [
+        "5L > 5M.",
+        "Call Blitzcrank Assist.",
+        "Q dash during assist hit.",
+        "Air jM > jH.",
+        "S1 then Super."
+      ],
+      "notes": "Vi and Blitzcrank are explicitly listed as a great team in the game's lore and meta."
+    },
+    {
+      "id": 108,
+      "champion": "Vi",
+      "category": "Advanced",
+      "name": "Charge Loop",
+      "inputs": [
+        "Q",
+        "5L",
+        "5M",
+        "5H",
+        "Q",
+        "S1",
+        "Super"
+      ],
+      "description": "Double Vault Breaker loop.",
+      "steps": [
+        "Q first charge.",
+        "Full chain 5L > 5M > 5H.",
+        "Q second charge cancel.",
+        "S1.",
+        "Super."
+      ],
+      "notes": "Two Q charges in one combo requires specific spacing. Practice in training mode."
+    },
+    {
+      "id": 109,
+      "champion": "Vi",
+      "category": "Advanced",
+      "name": "Tag Boxing",
+      "inputs": [
+        "5M",
+        "5H",
+        "Tag",
+        "5L",
+        "5M",
+        "S1",
+        "Super"
+      ],
+      "description": "Tag swap maintaining Vi's aggressive pressure.",
+      "steps": [
+        "5M > 5H on Vi.",
+        "Tag to partner.",
+        "5L > 5M.",
+        "S1.",
+        "Super."
+      ],
+      "notes": "Vi's aggression sets up ideal conditions for any partner character."
+    },
+    {
+      "id": 110,
+      "champion": "Vi",
+      "category": "Advanced",
+      "name": "Full Vi Route",
+      "inputs": [
+        "2L",
+        "5M",
+        "Q",
+        "5H",
+        "jM",
+        "jH",
+        "S1",
+        "Assist",
+        "Super"
+      ],
+      "description": "Vi's maximum damage combo route.",
+      "steps": [
+        "2L > 5M.",
+        "Q dash punch.",
+        "5H launcher.",
+        "Air jM > jH.",
+        "S1 on landing.",
+        "Assist extension.",
+        "Super."
+      ],
+      "notes": "Vi's top damage route. Requires practice but this is what a Vi main does every round."
+    },
+    {
+      "id": 111,
+      "champion": "Warwick",
+      "category": "Easy",
+      "name": "Primal Howl Starter",
+      "inputs": [
+        "5L",
+        "5M",
+        "5H",
+        "Q"
+      ],
+      "description": "Simple chain into Warwick's lunge.",
+      "steps": [
+        "Open with 5L.",
+        "Chain 5M > 5H.",
+        "Cancel to Q (lunge)."
+      ],
+      "notes": "Q on whiff is very unsafe. Only use after confirming the chain."
+    },
+    {
+      "id": 112,
+      "champion": "Warwick",
+      "category": "Easy",
+      "name": "Jaws of the Beast",
+      "inputs": [
+        "5L",
+        "5M",
+        "S1",
+        "5H"
+      ],
+      "description": "Chain using Warwick's S1 bite attack.",
+      "steps": [
+        "5L > 5M.",
+        "S1 Jaws of the Beast bite.",
+        "Continue 5H after bite connects."
+      ],
+      "notes": "S1 bite heals Warwick slightly. Keep biting to stay healthy in extended rounds."
+    },
+    {
+      "id": 113,
+      "champion": "Warwick",
+      "category": "Easy",
+      "name": "Low Hunt",
+      "inputs": [
+        "2L",
+        "2M",
+        "5H",
+        "S1"
+      ],
+      "description": "Low confirm into Warwick's bite.",
+      "steps": [
+        "2L > 2M low.",
+        "Stand and 5H launcher.",
+        "S1 bite."
+      ],
+      "notes": "Warwick heals from S1. Staying healthy while dealing damage is his strength."
+    },
+    {
+      "id": 114,
+      "champion": "Warwick",
+      "category": "Easy",
+      "name": "Blood Hunt Dash",
+      "inputs": [
+        "S2",
+        "5L",
+        "5M",
+        "5H"
+      ],
+      "description": "S2 blood hunt movement into full chain.",
+      "steps": [
+        "S2 Blood Hunt to dash toward low-health target.",
+        "Immediately 5L.",
+        "Chain 5M > 5H."
+      ],
+      "notes": "S2 moves Warwick very fast toward hurt opponents. Great gap-closer."
+    },
+    {
+      "id": 115,
+      "champion": "Warwick",
+      "category": "Easy",
+      "name": "Air Bite",
+      "inputs": [
+        "5H",
+        "jM",
+        "jH",
+        "S1"
+      ],
+      "description": "Launcher into aerial bite combo.",
+      "steps": [
+        "5H launch.",
+        "Air jM > jH.",
+        "S1 air bite."
+      ],
+      "notes": "Warwick's air bite heals on every hit. Very sustain-focused."
+    },
+    {
+      "id": 116,
+      "champion": "Warwick",
+      "category": "Advanced",
+      "name": "Infinite Duress",
+      "inputs": [
+        "2L",
+        "5M",
+        "5H",
+        "Q",
+        "S1",
+        "Super"
+      ],
+      "description": "Full combo into Warwick's lunge Super.",
+      "steps": [
+        "2L > 5M > 5H.",
+        "Q lunge through opponent.",
+        "S1 bite.",
+        "Super for pin finish."
+      ],
+      "notes": "Super (Infinite Duress) pins and bites the opponent multiple times. Huge damage and healing."
+    },
+    {
+      "id": 117,
+      "champion": "Warwick",
+      "category": "Advanced",
+      "name": "Hunt the Weak",
+      "inputs": [
+        "S2",
+        "5L",
+        "5M",
+        "5H",
+        "S1",
+        "Assist",
+        "Super"
+      ],
+      "description": "Maximum punishment on a low health target.",
+      "steps": [
+        "S2 Blood Hunt dash.",
+        "Full chain 5L > 5M > 5H.",
+        "S1 bite.",
+        "Assist.",
+        "Super."
+      ],
+      "notes": "Blood Hunt speed boost stacks with other attack bonuses. Great KO tool."
+    },
+    {
+      "id": 118,
+      "champion": "Warwick",
+      "category": "Advanced",
+      "name": "Bite Loop",
+      "inputs": [
+        "5M",
+        "5H",
+        "S1",
+        "5L",
+        "S1",
+        "Super"
+      ],
+      "description": "Multiple bite attacks looped for sustained healing.",
+      "steps": [
+        "5M > 5H.",
+        "S1 bite 1.",
+        "5L to link.",
+        "S1 bite 2.",
+        "Super."
+      ],
+      "notes": "Double S1 in one combo heals Warwick significantly while dealing high damage."
+    },
+    {
+      "id": 119,
+      "champion": "Warwick",
+      "category": "Advanced",
+      "name": "Corner Wolf",
+      "inputs": [
+        "2L",
+        "5M",
+        "Q",
+        "5H",
+        "jM",
+        "jH",
+        "S1",
+        "Super"
+      ],
+      "description": "Corner route using lunge to carry opponent.",
+      "steps": [
+        "2L > 5M.",
+        "Q lunge into corner.",
+        "5H launcher.",
+        "Air jM > jH.",
+        "S1 bite.",
+        "Super."
+      ],
+      "notes": "Q lunge carries Warwick to the corner. This is his ideal position."
+    },
+    {
+      "id": 120,
+      "champion": "Warwick",
+      "category": "Advanced",
+      "name": "Tag Wolf Pack",
+      "inputs": [
+        "5M",
+        "5H",
+        "Tag",
+        "Assist",
+        "S1",
+        "Super"
+      ],
+      "description": "Tag swap using Warwick as assist support.",
+      "steps": [
+        "5M > 5H on Warwick.",
+        "Tag to partner.",
+        "Warwick Assist bite from off-screen.",
+        "New champion S1.",
+        "Super."
+      ],
+      "notes": "Warwick's Assist bite heals the on-screen champion slightly too. Good team support."
+    },
+    {
+      "id": 121,
+      "champion": "Yasuo",
+      "category": "Easy",
+      "name": "Wind Slice",
+      "inputs": [
+        "5L",
+        "5M",
+        "236M"
+      ],
+      "description": "Quick poking combo that builds meter.",
+      "steps": [
+        "Open with 5L to close distance.",
+        "Link 5M for the chain.",
+        "Cancel with 236M for a safe knockdown."
+      ],
+      "notes": "Safe on block if you stop at 5M and do not commit to the special."
+    },
+    {
+      "id": 122,
+      "champion": "Yasuo",
+      "category": "Easy",
+      "name": "Steel Tempest Confirm",
+      "inputs": [
+        "5L",
+        "5M",
+        "5H",
+        "S1"
+      ],
+      "description": "Basic chain into Steel Tempest tornado.",
+      "steps": [
+        "5L > 5M > 5H.",
+        "Cancel to S1 (Steel Tempest) for the wind charge."
+      ],
+      "notes": "Third Steel Tempest fires a tornado. Track your charge count carefully."
+    },
+    {
+      "id": 123,
+      "champion": "Yasuo",
+      "category": "Easy",
+      "name": "Sweeping Blade",
+      "inputs": [
+        "S2",
+        "5L",
+        "5M",
+        "5H"
+      ],
+      "description": "Dash through opponent with Sweeping Blade then continue chain.",
+      "steps": [
+        "S2 Sweeping Blade to dash through opponent.",
+        "5L immediately after.",
+        "Chain 5M > 5H."
+      ],
+      "notes": "Dashing through resets the block direction. Great for mix-ups."
+    },
+    {
+      "id": 124,
+      "champion": "Yasuo",
+      "category": "Easy",
+      "name": "Wind Wall Control",
+      "inputs": [
+        "S1",
+        "5M",
+        "5H",
+        "S2"
+      ],
+      "description": "Place Wind Wall then move in for attack.",
+      "steps": [
+        "S1 Wind Wall to block incoming projectiles.",
+        "Advance safely: 5M > 5H.",
+        "S2 Sweeping Blade to close."
+      ],
+      "notes": "Wind Wall stops all projectiles. Use it when approaching zoning characters."
+    },
+    {
+      "id": 125,
+      "champion": "Yasuo",
+      "category": "Easy",
+      "name": "Air Launcher",
+      "inputs": [
+        "5H",
+        "jM",
+        "jH",
+        "S1"
+      ],
+      "description": "Standard launch into aerial Steel Tempest.",
+      "steps": [
+        "5H to launch.",
+        "Air jM > jH.",
+        "S1 in the air."
+      ],
+      "notes": "Airborne S1 hits as a forward slash with good range."
+    },
+    {
+      "id": 126,
+      "champion": "Yasuo",
+      "category": "Advanced",
+      "name": "Tornado Super",
+      "inputs": [
+        "5L",
+        "5M",
+        "5H",
+        "S1",
+        "S1",
+        "S1",
+        "Super"
+      ],
+      "description": "Build three Steel Tempest charges then explode with Super.",
+      "steps": [
+        "Chain 5L > 5M > 5H.",
+        "S1 charge 1.",
+        "S1 charge 2.",
+        "S1 charge 3 – tornado fires.",
+        "Super."
+      ],
+      "notes": "Third S1 fires the tornado which launches airborne opponents. Huge Super extension."
+    },
+    {
+      "id": 127,
+      "champion": "Yasuo",
+      "category": "Advanced",
+      "name": "Ekko Synergy",
+      "inputs": [
+        "5L",
+        "5M",
+        "Assist",
+        "5H",
+        "jM",
+        "jH",
+        "S1",
+        "Super"
+      ],
+      "description": "Yasuo plus Ekko Assist is the dominant duo in 2XKO.",
+      "steps": [
+        "5L > 5M.",
+        "Call Ekko Assist.",
+        "5H during Ekko's assist hit.",
+        "Air jM > jH.",
+        "S1 tornado.",
+        "Super."
+      ],
+      "notes": "Ekko Assist extends Yasuo combos perfectly. The best team in the current meta."
+    },
+    {
+      "id": 128,
+      "champion": "Yasuo",
+      "category": "Advanced",
+      "name": "Stance Cancel Loop",
+      "inputs": [
+        "5M",
+        "S2",
+        "5H",
+        "S2",
+        "S1",
+        "Super"
+      ],
+      "description": "Loop Sweeping Blade stance cancel for maximum damage.",
+      "steps": [
+        "5M.",
+        "S2 Sweeping Blade cancel.",
+        "5H from new position.",
+        "S2 cancel again.",
+        "S1 tornado.",
+        "Super."
+      ],
+      "notes": "Stance cancel loops are Yasuo's highest-skill technique. Requires precise timing."
+    },
+    {
+      "id": 129,
+      "champion": "Yasuo",
+      "category": "Advanced",
+      "name": "Three Super Chain",
+      "inputs": [
+        "5L",
+        "5M",
+        "5H",
+        "S1",
+        "S1",
+        "S1",
+        "Super",
+        "Assist",
+        "S2"
+      ],
+      "description": "Spend full resources for match-ending damage.",
+      "steps": [
+        "5L > 5M > 5H.",
+        "Three S1 charges into tornado.",
+        "Super.",
+        "Assist extension.",
+        "S2 Sweeping Blade to finish."
+      ],
+      "notes": "This route requires full meter and Assist. Only for finishing a round."
+    },
+    {
+      "id": 130,
+      "champion": "Yasuo",
+      "category": "Advanced",
+      "name": "Full Wind Route",
+      "inputs": [
+        "2L",
+        "5M",
+        "5H",
+        "S1",
+        "S2",
+        "jM",
+        "jH",
+        "S1",
+        "Super"
+      ],
+      "description": "Yasuo's maximum damage combo route.",
+      "steps": [
+        "Low 2L > 5M.",
+        "5H launcher.",
+        "S1 charge.",
+        "S2 Sweeping Blade in the air.",
+        "jM > jH air chain.",
+        "S1 aerial.",
+        "Super."
+      ],
+      "notes": "Yasuo's top route. Very satisfying to land and deals top-tier damage."
+    }
+  ]
+}

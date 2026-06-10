@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="badgeFill" x1="12" y1="10" x2="52" y2="54" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF5AA8"/>
+      <stop offset="1" stop-color="#D2FF4D"/>
+    </linearGradient>
+  </defs>
+  <path d="M16 8H52V46L42 56H12V18L16 8Z" fill="url(#badgeFill)"/>
+  <path d="M16 8H52V46L42 56H12V18L16 8Z" stroke="#17191F" stroke-width="3"/>
+  <path d="M18 14H48V20H18V14Z" fill="#FFFFFF" fill-opacity="0.16"/>
+  <text x="20" y="38" fill="#111111" font-family="Arial Black, Impact, sans-serif" font-size="19" font-weight="900">2X</text>
+</svg>
